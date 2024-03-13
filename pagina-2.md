@@ -13,6 +13,7 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 | ----------- | ----------- | ----------- | 
 | RF01 | O sistema deve permitir o cadastro de aviões. | (X) Essencial (   ) Desejável (   ) Opcional |
 | RF02 | O sistema deve permitir o cadastro de voos. | (X) Essencial (   ) Desejável (   ) Opcional |
+
 Quadro 1 – Descrição das funções do subsistema Gerenciar informações de aviões
 
 ##    4. Lista de funções do subsistema Gerenciar informações de empregados
